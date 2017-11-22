@@ -73,7 +73,7 @@ X-Nintendo-Device-Cert: <UNKNOWN ORIGIN>
 Content-type: application/x-www-form-urlencoded
 ```
 
-**params**
+**payload**
 
 POST
 ```
@@ -151,7 +151,7 @@ gets event course list
 
 **params**
 
-POST
+GET
 ```
 Expires=<TIME IT EXPIRES>
 Signature=<UNKNOWN ORIGIN>
@@ -172,7 +172,7 @@ gets a course, contains images and course itself. replace dots in url with cours
 
 **params**
 
-POST
+GET
 ```
 Expires=<TIME IT EXPIRES>
 Signature=<UNKNOWN ORIGIN>
