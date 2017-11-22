@@ -161,7 +161,7 @@ Key-Pair-Id=<UNKNOWN ORIGIN>
 **Response**
 
 responds with `content-type: binary/octet-stream`
-its an ASH file
+its an ASH0 file
 
 ***
 
